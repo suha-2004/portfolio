@@ -46,7 +46,7 @@ function Projects() {
         "https://github.com/suha-2004/CryptoPricePrediction",
 
       live:
-        "https://cryptoforecastai.streamlit.app/",
+        "https://cryptoforecastai.streamlit.ap/",
     },
 
 
@@ -82,7 +82,7 @@ function Projects() {
         "https://github.com/suha-2004",
 
       live:
-        "https://social-media-frontend-kmgh.onrender.com",
+        "https://social-media-frontend-kmgh.onrender.cm",
     },
 
 
@@ -118,7 +118,7 @@ function Projects() {
         "https://github.com/suha-2004",
 
       live:
-        "https://project-management-frontend-jhvh9.onrender.com",
+        "https://project-management-frontend-jhvh9.onrender.cm",
     },
 
 
@@ -189,7 +189,7 @@ function Projects() {
         "https://github.com/suha-2004",
 
       live:
-        "https://smartchef-rag-app.streamlit.app/",
+        "https://smartchef-rag-app.streamlit.ap/",
     },
 
   ];

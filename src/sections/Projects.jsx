@@ -46,7 +46,7 @@ function Projects() {
         "https://github.com/suha-2004/CryptoPricePrediction",
 
       live:
-        "https://cryptoforecastai.streamlit.ap/",
+        "https://cryptoforecastai.streamlit.app/",
     },
 
 
@@ -82,7 +82,7 @@ function Projects() {
         "https://github.com/suha-2004",
 
       live:
-        "https://social-media-frontend-kmgh.onrender.cm",
+        "https://social-media-frontend-kmgh.onrender.com",
     },
 
 
@@ -118,12 +118,44 @@ function Projects() {
         "https://github.com/suha-2004",
 
       live:
-        "https://project-management-frontend-jhvh9.onrender.cm",
+        "https://project-management-frontend-jhvh9.onrender.com",
     },
 
 
     // 4. SMART CAFE
-    
+    {
+      icon: "☕",
+
+      title: "Smart Cafe Ordering & Billing",
+
+      badge: <Coffee />,
+
+      description:
+        "A web-based cafe management system that simplifies menu management, customer ordering, billing, and daily cafe operations.",
+
+      tech: [
+        "Python",
+        "Flask",
+        "MySQL",
+        "HTML",
+        "CSS",
+      ],
+
+      features: [
+        "Digital menu management",
+        "Customer order processing",
+        "Automated bill generation",
+        "Cafe management workflow",
+      ],
+
+      status: "Web Application",
+
+      github:
+        "https://github.com/suha-2004",
+
+      live: null,
+    },
+
 
     // 5. SMART CHEF RAG
     {
@@ -157,7 +189,7 @@ function Projects() {
         "https://github.com/suha-2004",
 
       live:
-        "https://smartchef-rag-app.streamlit.ap/",
+        "https://smartchef-rag-app.streamlit.app/",
     },
 
   ];

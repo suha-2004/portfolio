@@ -7,7 +7,7 @@ const categories=[
 
 {
 title:"Programming Languages",
-skills:["Python","Java","C++","JavaScript"]
+skills:["Python","Java","C","JavaScript"]
 },
 
 
@@ -32,7 +32,6 @@ skills:[
 "React",
 "HTML",
 "CSS",
-"JavaScript",
 "Flask",
 "FastAPI"
 ]

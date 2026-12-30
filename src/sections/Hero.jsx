@@ -63,7 +63,7 @@ function Hero() {
           <div className="hero-actions">
 
             <a
-              href="/suha_latest resume.pdf"
+              href="/SR.pdf"
               className="primary-button"
               download
             >
